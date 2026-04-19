@@ -1,1 +1,18 @@
-{"name":"External Links","slug":"external-links","version":"1.0.0","description":"Auto-adds target=\"_blank\" and rel=\"noopener noreferrer\" to external links in post content. Optionally appends an icon.","author":"Contensio","author_url":"https://contensio.com","requires_contensio":"2.0.0","provider":"Contensio\\Plugins\\ExternalLinks\\ExternalLinksServiceProvider"}
+{
+    "name": "contensio/plugin-external-links",
+    "label": "External Links",
+    "description": "Auto-adds target=\"_blank\" and rel=\"noopener noreferrer\" to external links in post content. Optionally appends an icon.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Plugins\\ExternalLinks\\ExternalLinksServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Plugins\\ExternalLinks\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^0.1"
+    },
+    "removable": true
+}
