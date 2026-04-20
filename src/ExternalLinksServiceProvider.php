@@ -1,7 +1,7 @@
 <?php
 
 /**
- * External Links — Contensio plugin.
+ * External Links - Contensio plugin.
  * https://contensio.com
  *
  * @copyright   Copyright (c) 2026 Iosif Gabriel Chimilevschi
@@ -15,6 +15,8 @@ use Illuminate\Support\ServiceProvider;
 
 class ExternalLinksServiceProvider extends ServiceProvider
 {
+    protected string $ns = 'contensio-external-links';
+
     public function boot(): void
     {
         // Apply a filter to the fully-rendered post body HTML.
@@ -30,7 +32,7 @@ class ExternalLinksServiceProvider extends ServiceProvider
                     $href     = $m[2];
                     $linkHost = parse_url($href, PHP_URL_HOST) ?? '';
 
-                    // Internal links — leave untouched
+                    // Internal links - leave untouched
                     if ($linkHost === $host || str_ends_with($linkHost, '.' . $host)) {
                         return $m[0];
                     }

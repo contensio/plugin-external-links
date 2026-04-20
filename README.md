@@ -3,11 +3,11 @@
 Automatically adds `target="_blank"` and `rel="noopener noreferrer"` to every external link in post content. Internal links (same host or subdomains) are left untouched.
 
 **Features:**
-- Zero configuration — install and forget
+- Zero configuration - install and forget
 - Detects external links by comparing the link hostname against `APP_URL`
-- Handles subdomains correctly — `docs.yoursite.com` is treated as internal
-- Strips any existing `target` or `rel` attributes before adding the new ones — no duplicates
-- Applied via a content body filter — runs once on the rendered HTML, not per-link on the client
+- Handles subdomains correctly - `docs.yoursite.com` is treated as internal
+- Strips any existing `target` or `rel` attributes before adding the new ones - no duplicates
+- Applied via a content body filter - runs once on the rendered HTML, not per-link on the client
 
 ---
 
@@ -35,7 +35,7 @@ No migrations or configuration required.
 
 ## How it works
 
-The plugin hooks into `contensio/content/body` — a filter that receives the fully-rendered post body HTML as a string and must return the (optionally modified) string.
+The plugin hooks into `contensio/content/body` - a filter that receives the fully-rendered post body HTML as a string and must return the (optionally modified) string.
 
 A `preg_replace_callback` walks every `<a href="https?://...">` tag in the HTML. For each match:
 
